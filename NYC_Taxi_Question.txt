@@ -1,0 +1,4 @@
+1] Calculate mean speed
+2] Calculate the number of rides taken in the month of Feb. Feb is given by the 2 month column.
+3] Calculate the number of rides with a tip greater than $50.
+4] Calculate the number of rides where drop was JFK airport.
